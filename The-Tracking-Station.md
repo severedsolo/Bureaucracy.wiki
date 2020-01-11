@@ -10,4 +10,4 @@ The tracking station is balanced as follows:
 - **Lv2** - Enough DSN power to just about reach Mun with a Communotron 16
 - **Lv3** - Enough DSN power to just about reach Minmus with a Communotron 16
 - **Lv4** - Enough DSN power to reach Duna and Eve when they are reasonably close with a DTS-M1 or RA2
-- **Lv5** - Enough DSN power to reach anywhere in the Kerbin system with the appropriate antenna
+- **Lv5** - Enough DSN power to reach anywhere in the stock system with the appropriate antenna
