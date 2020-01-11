@@ -1,7 +1,7 @@
 The first time you start a game after installing Bureaucracy two files will be created:
 
-- <KSP Directory>/GameData/Bureaucracy/defaultSettings.cfg
-- <KSP Directory>/GameData/Bureacracy/BureaucracySettings.cfg
+- **KSP Directory**/GameData/Bureaucracy/defaultSettings.cfg
+- **KSP Directory**/saves/**your save**>/BureaucracySettings.cfg
 
 The first are default settings that will be applied to all new games.
 The second are save specific settings.
