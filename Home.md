@@ -6,7 +6,7 @@
 
 A monthly budget is allocated based on your space programs Reputation.  Kerbals need to be paid, and Facilities have a maintenance cost.
 
-Once costs have been paid, whatever is left is split between 3 departments, “Budget”, “Facilities/Construction” and “Research”
+Once costs have been paid, whatever is left is split between 3 departments, “Program Budget”, “Facilities/Construction” and “Research”
 
 “Budget” department is basically your rocket building money. Facility Upgrades are handled by the construction department, and the Research Department analyse science that has been returned. 
 
