@@ -12,12 +12,12 @@ Upgrades can be "prioritised" (built first) by clicking the "Upgrade" button aga
 
 **A practical example**
 
-Your net budget will be 550,000 funds this month, and you have requested a Lv4 Tracking Station upgrade (which costs 152,000 funds). You have also requested a Lv2 Launchpad upgrade (38000 funds).
+Your net budget will be 550,000 funds this month, and you have requested a Lv4 Tracking Station upgrade (which costs 152,000 funds). You have also requested a Lv2 Launchpad upgrade (38,000 funds).
 
-You have allocated 20% of your budget to Construction, meaning they can spend a maximum of 165,000 funds this month (550,000 x 20%). Let's imagine that you've prioritised your launchpad upgrade.
+You have allocated 20% of your budget to Construction, meaning they can spend a maximum of 110,000 funds this month (550,000 x 20%). Let's imagine that you've prioritised your launchpad upgrade.
 
-Of the available 190,000 funds, 38000 is allocated to the Launchpad upgrade (the cost of the upgrade). This completes the upgrade, so the Launchpad will be upgraded.
+Of the available 110,000 funds, 38000 is allocated to the Launchpad upgrade (the cost of the upgrade). This completes the upgrade, so the Launchpad will be upgraded.
 
-The construction department now has 127,000 funds leftover. This isn't enough to complete the Tracking Station upgrade, so they will use those funds to progress the upgrade, but it won't complete. Next month the Tracking Station will only need 25,000 funds to complete, so if nothing else changes, the upgrade will be completed next month.
+The construction department now has 72,000 funds leftover. This isn't enough to complete the Tracking Station upgrade, so they will use those funds to progress the upgrade, but it won't complete. Next month the Tracking Station will only need 80,000 funds to complete, so if nothing else changes, the upgrade will be completed next month.
 
 As you can see, allocating more of your budget to the Construction Department would complete the upgrade quicker, but there is a trade off. You will either need to pull funding from your research department (and possibly get less science as a result) or give yourself less money to build rockets. 
