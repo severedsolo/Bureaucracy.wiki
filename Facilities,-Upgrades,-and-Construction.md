@@ -12,7 +12,7 @@ Upgrades can be "prioritised" (built first) by clicking the "Upgrade" button aga
 
 **A practical example**
 
-Your net budget will be 550,000 funds this month, and you have requested a Lv4 Launchpad upgrade (which costs 152,000 funds). You have also requested a Lv2 Runway upgrade (38000 funds).
+Your net budget will be 550,000 funds this month, and you have requested a Lv4 Tracking Station upgrade (which costs 152,000 funds). You have also requested a Lv2 Launchpad upgrade (38000 funds).
 
 You have allocated 20% of your budget to Construction, meaning they can spend a maximum of 165,000 funds this month (550,000 x 20%). Let's imagine that you've prioritised your launchpad upgrade.
 
