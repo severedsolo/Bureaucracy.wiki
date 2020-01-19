@@ -6,11 +6,9 @@ Every budget cycle, the Research department will use the funding you have alloca
 
 **A practical example**
 
-Let's use our example from Facilities again:
+Your net budget will be 825,000 funds this month
 
-Your net budget will be 550,000 funds this month
-
-You have allocated 20% of your budget to Reasearch, meaning they can spend a maximum of 165,000 funds this month (550,000 x 20%). Let's assume you are using default settings (1 science = 1,000 funds), meaning the science department can release a maximum of 165 science (165,000/1000) this month if you don't increase their funding.
+You have allocated 20% of your budget to Reasearch, meaning they can spend a maximum of 165,000 funds this month (825,000 x 20%). Let's assume you are using default settings (1 science = 1,000 funds), meaning the science department can release a maximum of 165 science (165,000/1000) this month if you don't increase their funding.
 
 You have two experiments queued up to analyse, let's imagine they are worth 100 science each.
 
