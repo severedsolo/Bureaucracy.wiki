@@ -5,6 +5,8 @@ Your kerbals are mostly a happy bunch, but two things will really annoy them, an
 
 Every kerbal will be unhappy if you can't pay them. Some kerbals will be more tolerant of this than others though, (you can get away with not paying a stupid kerbal for longer than a not so stupid one). Eventually though, if the crew aren't being paid, they will quit.
 
+A Kerbals current morale can be seen in the Astronaut Complex
+
 Kerbals dying will also negatively affect morale, but a Kerbal with a high "courage" stat may just shrug it off.
 
 Kerbals will remember an "incident" for 6 months, before morale recovers.
