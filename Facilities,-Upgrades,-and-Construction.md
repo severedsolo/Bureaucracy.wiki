@@ -21,3 +21,9 @@ Of the available 110,000 funds, 38000 is allocated to the Launchpad upgrade (the
 The construction department now has 72,000 funds leftover. This isn't enough to complete the Tracking Station upgrade, so they will use those funds to progress the upgrade, but it won't complete. Next month the Tracking Station will only need 80,000 funds to complete, so if nothing else changes, the upgrade will be completed next month.
 
 As you can see, allocating more of your budget to the Construction Department would complete the upgrade quicker, but there is a trade off. You will either need to pull funding from your research department (and possibly get less science as a result) or give yourself less money to build rockets. 
+
+**Closed Facilities**
+A facility can be closed if you do not have enough budget/funds to cover it's maintenance. Currently closable facilities and their effects are:
+
+- **Astronaut Complex** - you will not be able to hire new kerbals.
+- **VAB/SPH** - You will be restricted to two launches a month. Any further launches will result in the engineers forgetting to fuel the craft when it gets to the launchpad.
