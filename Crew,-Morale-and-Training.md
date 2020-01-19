@@ -10,3 +10,5 @@ Kerbals dying will also negatively affect morale, but a Kerbal with a high "cour
 Kerbals will remember an "incident" for 6 months, before morale recovers.
 
 Newly recruited Kerbals are not available straight away, they will need to go through a training period first (Kerbals may also be occasionally returned to training due to a random event)
+
+Kerbal Hire cost is fixed at 60k per kerbal (we can assume this covers training costs)
