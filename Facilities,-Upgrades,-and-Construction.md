@@ -8,7 +8,7 @@ As a general rule, upgrading a building will double it's current limits (so for 
 
 Before an upgrade can be completed, the Construction department need to be allocated a budget. They will then use that budget to progress the upgrade.
 
-Upgrades can be "prioritised" (built first) by clicking the "Upgrade" button again.
+Upgrades can be "prioritised" (built first) by clicking the "Upgrade" button again, and cancelled by clicking the button for a third time (you will get a warning before cancelling, just in case).
 
 **A practical example**
 
