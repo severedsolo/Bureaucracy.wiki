@@ -37,8 +37,8 @@ If you intend to change your costs manually, first set "AutoBalanceSettings" to 
 - BaseStrikesBeforeKerbalQuits - How many strikes a 100% stupid Kerbal will take before quitting (modified by stupidity)
 - StrikeMemoryMonths - How long a strike stays on a Kerbals record
 - DeadKerbalRepPenaltyPercent - How much rep (as a percentage) is lost if a Crewed vessel suffers a Kerbal loss (if multiple Kerbals die at once, this is only applied once)
-     RetirementEnabled (bool) - whether Kerbals will be allowed to retire.
-    RetirementExtensionFactor (float) - how much of a completed missions MET is added to the retirementDate (so for example: if this was set to 0.5 and a kerbal had been gone for 10 days, their retirement would be pushed back by 5 days).
-    MinimumTerm (int) - The minimum amount of time (in years) a Kerbal will be given before they retire.
-    MaximumTerm (int) - The maximum amount of time (in years) a Kerbal will be given before they retire (note this does not include "extra time" from doing missions. This is the base value a kerbal is assigned when the retirement system runs on that Kerbal for the first time).
-    BaseTrainingFee (int) - The base cost of training. The actual cost is calculated as BaseTrainingFee*<kerbals new level>
+- RetirementEnabled (bool) - whether Kerbals will be allowed to retire.
+- RetirementExtensionFactor (float) - how much of a completed missions MET is added to the retirementDate (so for example: if this was set to 0.5 and a kerbal had been gone for 10 days, their retirement would be pushed back by 5 days).
+- MinimumTerm (int) - The minimum amount of time (in years) a Kerbal will be given before they retire.
+- MaximumTerm (int) - The maximum amount of time (in years) a Kerbal will be given before they retire (note this does not include "extra time" from doing missions. This is the base value a kerbal is assigned when the retirement system runs on that Kerbal for the first time).
+- BaseTrainingFee (int) - The base cost of training. The actual cost is calculated as BaseTrainingFee*<kerbals new level>
