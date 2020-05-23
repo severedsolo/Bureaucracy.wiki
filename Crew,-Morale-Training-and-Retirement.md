@@ -1,3 +1,5 @@
+**Morale**
+
 Your kerbals are mostly a happy bunch, but two things will really annoy them, and may even cause them to quit:
 
 - Not having enough budget to cover their wages.
@@ -11,6 +13,18 @@ Kerbals dying will also negatively affect morale, but a Kerbal with a high "cour
 
 Kerbals will remember an "incident" for 6 months, before morale recovers.
 
+**Training**
+
 Newly recruited Kerbals are not available straight away, they will need to go through a training period first (Kerbals may also be occasionally returned to training due to a random event)
 
 Kerbal Hire cost is fixed at 60k per kerbal (we can assume this covers training costs)
+
+_The following applies to Bureaucracy 1.4 and above_
+
+Kerbals can be trained from the "Crew" section in the main UI. The cost of training is 60k*<new level> It takes <new level> months to complete the training, and the Kerbal will be unavailable while they are being trained.
+
+**Retirement**
+
+Kerbals have a retirement date where they will quit your program and enjoy a quiet life eating snacks etc.
+
+This retirement age can be delayed by sending Kerbals on a mission. Although they will still retire, the retirement age will be pushed back based on the length of the mission.
