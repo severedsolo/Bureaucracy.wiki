@@ -21,7 +21,7 @@ Kerbal Hire cost is fixed at 60k per kerbal (we can assume this covers training 
 
 _The following applies to Bureaucracy 1.4 and above_
 
-Kerbals can be trained from the "Crew" section in the main UI. The cost of training is 60k*<new level> It takes <new level> months to complete the training, and the Kerbal will be unavailable while they are being trained.
+Kerbals can be trained from the "Crew" section in the main UI. The cost of training is 60k*(New Level) It takes (New Level) months to complete the training, and the Kerbal will be unavailable while they are being trained.
 
 **Retirement**
 
