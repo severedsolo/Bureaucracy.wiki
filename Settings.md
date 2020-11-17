@@ -41,4 +41,4 @@ If you intend to change your costs manually, first set "AutoBalanceSettings" to 
 - RetirementExtensionFactor (float) - how much of a completed missions MET is added to the retirementDate (so for example: if this was set to 0.5 and a kerbal had been gone for 10 days, their retirement would be pushed back by 5 days).
 - MinimumTerm (int) - The minimum amount of time (in years) a Kerbal will be given before they retire.
 - MaximumTerm (int) - The maximum amount of time (in years) a Kerbal will be given before they retire (note this does not include "extra time" from doing missions. This is the base value a kerbal is assigned when the retirement system runs on that Kerbal for the first time).
-- BaseTrainingFee (int) - The base cost of training. The actual cost is calculated as BaseTrainingFee*<kerbals new level>
+- BaseTrainingFee (int) - The base cost of training. The actual cost is calculated as BaseTrainingFee*(Kerbals new level)
