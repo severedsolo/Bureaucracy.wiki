@@ -15,7 +15,7 @@ You have two experiments queued up to analyse, let's imagine they are worth 100 
 The budget is allocated as follows:
 
 - Experiment 1 - 165 science left to allocate, 100 science allocated, experiment is completed you get 100 science.
-- Experiment 2 - 65 science left to allocate, but we need 100. 65 science is given to you, and the remaining 45 will have to be analysed next month.
+- Experiment 2 - 35 science left to allocate, but we need 100. 65 science is given to you, and the remaining 45 will have to be analysed next month.
 
 Again, increasing your research allocation will obviously complete experiments quicker, but there is a trade off between construction and budget. 
 
